@@ -1,6 +1,6 @@
 ---
 name: mi-stock-selection
-description: "This skill should be used when the user wants to screen A-share stocks, select sectors, or decide entry/exit timing using MI师/MI姐's distilled trading methodology. It encodes a complete top-down workflow: judge the broader market trend (Dow) then locate the Elliott wave position (ABC/1-2-3-5), pick sector by rotation (high vs bottom), wait for structure (moving-average support, W-bottom, divergence), wait for confirmation signals (volume plus big-yang-line plus long-lower-shadow), enter on triple-resonance (market plus sector plus stock), then apply position/risk control. Also encodes the small-yang-line accumulation pattern (小阳建仓): identify low-position gentle accumulation with quantified criteria and a TDX screener. v2.0 adds a bear-market B-wave playbook (10/27–11/30): monthly ABC downcycle, 250-day-line breakout rules, volume thresholds, half-position rolling, bank/sector rotation shifts. Triggers include: 选股, 选板块, 买卖点, 大盘见底, 三重共振, 回踩低吸, 波浪ABC, 均线支撑, 底部板块, 高位三兄弟, MI师/MI姐 方法论, 医药/证券/红利 选股, 小阳建仓, 小阳线吸筹, 温水煮青蛙, 全市场扫描, 熊市B浪, 250线战法, 五周线, 量能标尺. All views are the host's personal opinions distilled from broadcasts, NOT investment advice."
+description: "This skill should be used when the user wants to screen A-share stocks, select sectors, or decide entry/exit timing using MI师/MI姐's distilled trading methodology. It encodes a complete top-down workflow: judge the broader market trend (Dow) then locate the Elliott wave position (ABC/1-2-3-5), pick sector by rotation (high vs bottom), wait for structure (moving-average support, W-bottom, divergence), wait for confirmation signals (volume plus big-yang-line plus long-lower-shadow), enter on triple-resonance (market plus sector plus stock), then apply position/risk control. Also encodes the small-yang-line accumulation pattern (小阳建仓): identify low-position gentle accumulation with quantified criteria and a TDX screener. v2.0 adds a bear-market B-wave playbook (10/27–12/10): monthly ABC downcycle, 250-day-line breakout rules, volume thresholds, half-position rolling, bank/sector rotation shifts, left-side dip buying, gap stop-loss, breakout-after-consolidation, capital-vs-theme discipline. Triggers include: 选股, 选板块, 买卖点, 大盘见底, 三重共振, 回踩低吸, 波浪ABC, 均线支撑, 底部板块, 高位三兄弟, MI师/MI姐 方法论, 医药/证券/红利 选股, 小阳建仓, 小阳线吸筹, 温水煮青蛙, 全市场扫描, 熊市B浪, 250线战法, 五周线, 量能标尺, 左侧低吸, 缺口止损, 买横买坑不买竖, 观察仓, 翻倍撤本金. All views are the host's personal opinions distilled from broadcasts, NOT investment advice."
 agent_created: true
 ---
 
@@ -8,10 +8,10 @@ agent_created: true
 
 ## Overview
 
-把 MI师/MI姐 多场直播（6/08–7/20 牛市框架 + 2026/10/27–11/30 熊市增量）的操作建议与背后理论体系蒸馏成一个**自上而下、可执行的选股工作流**。
+把 MI师/MI姐 多场直播（6/08–7/20 牛市框架 + 2026/10/27–12/10 熊市增量）的操作建议与背后理论体系蒸馏成一个**自上而下、可执行的选股工作流**。
 它不是给"买卖哪只票"的结论，而是给一套**判断框架 + 检查清单**，让使用者照着一步步筛出符合"底部+共振+回踩低吸"的标的，并规避高位接盘。
 
-> **v2.0（2026-12-01 更新）**：10/27–11/30 共 25+ 场录音转写精读完成，新增熊市 B 浪实战手册 `references/bear-market-playbook.md`。**旧框架为牛市/震荡市语境，当前大周期已改判为月线 ABC 下跌，熊市规则优先于旧规则**——详见下文「v2.0 覆盖规则」。
+> **v2.0（2026-12-10 更新）**：10/27–12/10 共 30+ 场录音转写精读完成，新增熊市 B 浪实战手册 `references/bear-market-playbook.md`，并追加 12/01 操作级增量 `references/20261201_直播精读.md` 与 12/03–12/10 五场早盘增量 `references/20261203-1210_直播精读.md`。**旧框架为牛市/震荡市语境，当前大周期已改判为月线 ABC 下跌，熊市规则优先于旧规则**——详见下文「v2.0 覆盖规则」。
 
 > 适用市场：A 股（含港股/红利视角）。所有结论均为主持人个人观点，使用时须自行判断，非投资依据。
 
@@ -31,7 +31,7 @@ agent_created: true
 
 一句话：**大盘未见底（日线 W 底 / 底背离）前不做；见底后只做"大盘+板块+个股"三重共振的回踩低吸。**
 
-## v2.0 覆盖规则（熊市优先，2026-10-27 → 11-30）
+## v2.0 覆盖规则（熊市优先，2026-10-27 → 12-10）
 
 > 详细口径、点位与出处见 `references/bear-market-playbook.md`。与旧规则冲突时，**以本节为准**。
 
@@ -43,6 +43,16 @@ agent_created: true
 6. **仓位收紧**：熊市最多 **三成仓**，常规五成、留三成机动仓；半仓滚动法；1–2 只票集中；一年出手 2–3 次；**禁止下跌趋势补仓摊平**；春节前严控、不持股过节；**10 点前/早上不交易，尾盘低吸，周四五不开仓**。
 7. **板块改判**：**银行由看多改为明确不看**（月线顶背离、诱多）；保险/酿酒/电力/电信运营/运输服务/农林牧渔为防守方向；**国产替代（底部未涨半导体）+ AI 应用/国产算力**是唯一明确看多方向；证券是锚定物但须放量 5% 大阳/站上 5 周线 1426 才确认；基金重仓股、走过主升的票、有色黄金、传媒高位一律反弹即减。
 8. **认知底线**：底部赚筹码、高位赚溢价；高赔率 > 高胜率（上方 50% 空间、错了 3%–5% 止损）；卖飞认知；"新手死于追高、老手死于抄底、高手死于杠杆"。
+9. **12/01 操作级增量**（详见 `references/20261201_直播精读.md`）：**买点看 60 分钟金叉、卖点看 30 分钟死叉**（买慢卖快）；**趋势票 vs 反弹票**——横盘替代下跌的票在 C 浪下杀时走主升（三浪），急涨反弹票弹完就杀，两者不可混做；**横盘替代下跌=强势**是筛趋势票核心法；黄金分割测算 B 浪目标/回本位（50% + 前高，到压力位不回本也走）；250 线附近精准开仓、不追高；连板换手板减 20% 仓降成本、5 日线防守；弱势红三兵（阳线递减+放量+上影）=反弹乏力。
+10. **12/03–12/10 五场早盘增量**（详见 `references/20261203-1210_直播精读.md`）：
+    - **买横买坑不买竖**：横盘 = 主力建仓成本区，破位多为挖坑；低位横久高飞、高位横久必跌；已涨 2–3 天的"竖"只能短线且破 5 日线就走。
+    - **缺口理论交易逻辑**：启动缺口（周线/月线）不能回补，**回补即诱多、清仓认亏**；日线缺口可能是中继或衰竭，需结合位置。
+    - **资金期限匹配交易模式**：短线=主力出货时"偷"一段（最难）；中线=与主力一起建仓、忍受洗盘；长线=赚行业预期+估值修复。翻倍后**撤出本金只留利润博弈**，月线缺口回补+破月线 MA5 才算真正破位。
+    - **量价硬判读**：底部不放巨量是好事，放巨量=行情结束；缩量上涨=无抛压；**放量冲高回落=真风险**；连续跌停不接（等急跌→缓跌→止跌）。
+    - **下跌板块才有参考意义**：判断是"跌到支撑"还是"刚开始跌"，跌到支撑才低吸；上涨板块是对前期预判的奖赏，不是买点。
+    - **试错买点**：预判头肩底 → 支撑位建仓，错了止损；不在错误路线上加仓。
+    - **仓位与回踩**：回踩 10 日线企稳最佳、20 日线破位=复杂调整；日内 T 卖多少买回多少只降成本（不推荐），优先周线级半仓滚动；观望时用 100 股**观察仓**；方向不明绝不开新仓。
+    - **看大盘位置决定仓位**：底部（3585/3600 附近）可低吸，接近压力（3650/3750）不开新仓；大盘只用于判断主力意图与仓位，不用于直接买卖个股。
 
 ## 选股工作流（6 步）
 
@@ -115,6 +125,8 @@ agent_created: true
 - `references/watchlist-review.md` — 自选池批量复盘（150+只）的数据获取顺序、判读速查表与已知坑
 - `references/xiaoyang-accumulation.md` — 小阳建仓形态：定义、五大特征量化口径、失败信号、TDX 选股公式与复盘判读速查
 - `references/bear-market-playbook.md` — **v2.0 熊市 B 浪实战手册（10/27–11/30）**：大周期改判、250 线战法、量能标尺、破位/仓位新规、板块地图、典型战法与场次索引
+- `references/20261201_直播精读.md` — **12/01 早盘+下午盘操作级增量**：60 分钟买点/30 分钟卖点、趋势票 vs 反弹票、横盘替代下跌、黄金分割测算、连板换手板、板块全景复盘与个股点位
+- `references/20261203-1210_直播精读.md` — **12/03–12/10 五场早盘增量（本轮最新）**：左侧/右侧、买横买坑、缺口止损、资金期限匹配、翻倍撤本金、量价判读表、下跌板块低吸法、观察仓、日内 T、板块轮动与个股点位
 
 > 注：本技能所有内容蒸馏自 AI 转写文本，存在音似误差（如"注顶"=筑顶、"铺位"=补仓、"拨印"=博弈），引用时已按语境校正。技术指标体系（MACD/KDJ/RSI/ATR/BOLL）来自主持人教学 PDF，作微观买卖点显微镜。
 > 转写原始稿：`D:\BaiduNetdiskDownload\Substack\transcripts\`（10/27–11/30，含 `.转录.md` 与 `.zh.vtt`）。所有观点均为主持人个人观点，非投资建议。

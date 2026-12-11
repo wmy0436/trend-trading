@@ -12,7 +12,7 @@
 | **[candlestick-charting](candlestick-charting/)** | 日本蜡烛图（史蒂夫·尼森） | 38 种核心形态识别、反转/持续/十字线系列、多技术共同参照 | v1.0 |
 | **[trend-trading](trend-trading/)** | 波浪理论 + 均线 + EXPMA + 资金分析 | 趋势判断、入场/持仓/止损量化规则、波浪定位、底部识别 | v3.2 |
 | **[integrated-stock-analysis](integrated-stock-analysis/)** | 五大理论整合 | 五维交叉验证流水线、统一评分、信号矛盾优先级裁决 | v1.1 |
-| **[mi-stock-selection](mi-stock-selection/)** | MI师直播方法论（道氏+波浪+均线+量价+背离+三重共振；含2026/10–11熊市增量） | 看多板块筛选、回踩低吸、底部信号确认、小阳建仓识别+TDX全市场扫描、大盘门控与仓位风控、熊市B浪实战（250线战法/量能标尺/半仓滚动） | v2.0 |
+| **[mi-stock-selection](mi-stock-selection/)** | MI师直播方法论（道氏+波浪+均线+量价+背离+三重共振；含2026/10–12熊市增量） | 看多板块筛选、回踩低吸、底部信号确认、小阳建仓识别+TDX全市场扫描、大盘门控与仓位风控、熊市B浪实战（250线战法/量能标尺/半仓滚动/买横买坑/缺口止损/翻倍撤本金） | v2.1 |
 
 ## 五维分析流水线
 
@@ -65,7 +65,9 @@ trend-trading/
 │   └── references/sector-view.md         # 看多板块与代表标的观点
 │   └── references/checklist.md           # 操作清单与一票否决项
 │   ├── references/xiaoyang-accumulation.md # 小阳建仓形态：量化判据+TDX选股公式
-│   └── references/bear-market-playbook.md # v2.0 熊市B浪实战手册（10/27–11/30增量）
+│   ├── references/bear-market-playbook.md # v2.1 熊市B浪实战手册（10/27–12/10增量）
+│   ├── references/20261201_直播精读.md   # 12/01 操作级增量（60分钟买/30分钟卖、趋势票vs反弹票）
+│   └── references/20261203-1210_直播精读.md # 12/03–12/10 五场早盘增量（买横买坑/缺口止损/资金期限/量价判读）
 └── README.md                             # 本文件
 ```
 
